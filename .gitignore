@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+*.spec
+dist/
+.idea/
+test_dup_folder/
